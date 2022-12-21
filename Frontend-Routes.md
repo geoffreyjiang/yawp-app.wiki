@@ -2,10 +2,10 @@
 - Homepage will display all business
 
 ## /login
-- Login form
+- Displays login form
 
 ## /signup
-- Signup form
+- Displays signup form
 
 ## /biz
 - Displays businesses information, reviews and questions
