@@ -15,8 +15,6 @@
     - POST: /api/biz/:id/reviews
 - Get all reviews for the business by the business's id 
     - GET: /api/biz/:id/reviews
-- Get the review of the business by the review Id 
-    - GET: /api/biz/:id/reviews/:id
 - Edit a Review 
     - PUT: /api/biz/:id/reviews/:reviewId
 - Delete a Review 
