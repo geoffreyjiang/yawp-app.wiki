@@ -16,9 +16,9 @@
 - Get all reviews for the business by the business's id 
     - GET: /api/biz/:id/reviews
 - Edit a Review 
-    - PUT: /api/biz/:id/reviews/:reviewId
+    - PUT: /api/reviews/:reviewId
 - Delete a Review 
-    - DELETE: /api/biz/:id/reviews/:reviewId
+    - DELETE: /api/reviews/:reviewId
 
 # Questions - partial
 - Create a question for a business based on the Business's id 
